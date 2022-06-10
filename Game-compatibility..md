@@ -21,7 +21,7 @@ The current state of the games tested so far can be found below:
 | Assassin's Creed Brotherhood | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Assassin's Creed II | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Assassin's Creed III | 320x240  |  |  |  | Yes | | Works almost perfectly (complains about the lack of a player for audio/mpeg, possibly missing audio fx) |
-| Assassin's Creed Revelations | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
+| Assassin's Creed Revelations | 240x320, 320x240, 320x240 (Touch)  |  |  |  |  | Yes | Works perfectly |
 | Asteroids | 320x240, 240x320  |  |  |  | | Yes | Works perfectly |
 | Bionic Commando Rearmed | 240x320 |  |  |  |  | Yes | Works perfectly, but requires the Nokia control scheme |
 | Block Breaker 3 Unlimited | 240x320, 320x240  |  |  |  | | Yes | Works perfectly |
