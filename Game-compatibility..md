@@ -28,6 +28,8 @@ The current state of the games tested so far can be found below:
 | Bomberman 3D Atomic | 240x320, 320x240  |  | Yes |  | | | Crashes while trying to load a stage |
 | Bomberman Deluxe | 240x320  |  |  |  | | Yes | Works perfectly |
 | Bomberman Panic | 240x320, 320x240  |  |  |  | Yes |  | Everything works, but music playback is a bit wonky |
+| Brothers in Arms - Art of War | 240x320  |  | Yes |  |  |  | Works perfectly up until the parachute section, then crashes with a Canvas.repaint() error |
+| Brothers in Arms - Earned in Blood | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Clone 3D | 320x240  |  |  |  | | Yes | Works perfectly, console throws a few errors, but they have no effect in the game |
 | Colin McRae Dirt 3D | 320x240  |  | Yes |  | | | Works fine up until the menus, then fails to load any track with an object array NullPointerException |
 | Contra 4 | 240x320, 320x240  |  | |  | | Yes | Works perfectly |
@@ -59,8 +61,11 @@ The current state of the games tested so far can be found below:
 | High Speed 3D |  320x240  | | Yes |  |  |  | Works up until the menu screen, then freezes on the loading right after it, console has errors on m3g.Appearance.setTexture() and m3g.Mesh.getAppearance() |
 | Jetboat 3D | 240x320, 320x240  | Yes |  |  |  |  | Freezes on the start logos, spams many Unknown Source errors at lcdui.Canvas.repaint(), notifySetCurrent() and setCurrent()|
 | Little Big City 2 | 240x320  | | |  | Yes |  | Works almost perfectly, complains about the lack of a player for audio/mpeg |
+| Medal of Honor Airborne 2D | 240x320  | | |  | Yes |   | Almost perfect. Some wav sfx crash the game, so disable audio in those cases |
+| Micro Counter Strike | 240x320  |  | Yes |  |  |   | Crashes on the match's load screen because of a m3g.Group.addChild() error |
 | Modern Combat 2 - Black Pegasus | 320x240  | | |  |  | Yes  | Works perfectly |
 | Modern Combat 4 - Zero Hour | 320x240  | | |  |  | Yes | Works perfectly |
+| Moto GP 08 | 240x320  | | |  |  | Yes | Works perfectly |
 | Motocross Trial Extreme | 320x240  | |  |  | Yes |  | Works great, but crashes after the trial start countdown if sfx is enabled |
 | N.O.V.A. - Near Orbit Vanguard Alliance | 320x240  | |  |  |  | Yes | Works perfectly |
 | N.O.V.A. 3 | 320x240  | |  |  | Yes |  | Works almost perfectly, but some wav playback errors are thrown on the console |
@@ -71,6 +76,7 @@ The current state of the games tested so far can be found below:
 | Pinball 3D Timeshock | 320x240  | Yes |  |  |  |  | Crashes at the initial loading screen with errors on multiple m3g functions as well as lcdui |
 | Plants vs. Zombies | 400x240(lanscape) Touch  | |  |  |  | Yes | Works Perfectly |
 | Powerboat Challenge | 240x320, 320x240  |  | Yes |  |  |  | Menus work, but doesn't render anything 3D |
+| Prince of Persia - The Two Thrones | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Pyramid Bloxx | 240x320, 320x240  | |  |  |  | Yes | Works Perfectly |
 | R.U.S.H | 240x320, 320x240  |  | Yes |  |  |  | Menus work, but throws a NullPointerException at Vector.size i Canvas repaint() while trying to load the actual game |
 | Rally Master Pro | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
@@ -79,6 +85,8 @@ The current state of the games tested so far can be found below:
 | 魔兽远征-恶魔猎手觉醒 (RPG Warcraft) | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly. |
 | Sega Rally 3D |  320x240  | Yes |  |  |  |  | White Screen after the audio selection screen |
 | Shadow of Egypt 3D | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
+| Shadow Walker | 240x320  |  |  |  |  | Yes | Works perfectly |
+| Shadow Zone: Chernobyl - The Nuclear Apocalypse | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Sim City Deluxe | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly, but needs the Nokia control scheme |
 | Snake Revolution | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | Solid Weapon 2 3D | 320x240  |  | Yes |  |  | | Gets to the menu, but doesn't load any stage |
