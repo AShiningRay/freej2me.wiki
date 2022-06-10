@@ -40,15 +40,15 @@ The current state of the games tested so far can be found below:
 | Fast and Furious 6 | 240x320, 320x240  | | |  | | Yes | Works Perfectly |
 | Flatout 3D | 320x240  | Yes | |  | | | Crashes on boot with a StackOverflowError on lcdui.Display.setCurrent() |
 | Galaga X | 240x320, 320x240  | | |  | | Yes | Works Perfectly |
-| Galaxy on Fire 2 | 240x320  | | Yes |  | |  | Works Perfectly |
+| Galaxy on Fire 2 (3D) | 240x320  | | Yes |  | |  | Works well up to the menu, then doesn't render 3D objects |
 | Galazer Deluxe | 240x320, 320x240  | | |  | Yes |  | Works almost perfectly, complains at the lack of a player for audio/mpeg, no audio |
-| Gangstar - Crime City | 320x240  | | |  | Yes |  | Works perfectly |
+| Gangstar - Crime City | 320x240  | | |  |  | Yes | Works perfectly |
 | Gangstar 2 - Kings of L.A. | 320x240  | | Yes |  |  |  | Gets to the menu, then crashes on the loading screen with a NullPointer on lcdui.Displayable.showNotify, could be the jar |
-| Gangstar 3 - Miami Vindication | 320x240  | | |  | Yes |  | Works perfectly, spams the console with "m_cheat:" followed by the five last movement keys pressed. |
+| Gangstar 3 - Miami Vindication | 320x240  | | |  |  | Yes | Works perfectly, spams the console with "m_cheat:" followed by the five last movement keys pressed. |
 | Gangstar Rio - City of Saints | 320x240  | | |  | Yes |  | Works almost perfectly, music playback is a bit wonky |
-| GT Racing 2 - The Real Car Experience | 320x240  | | |  | Yes |  | Works perfectly |
-| Guitar Hero III | 240x320, 320x240  | | |  | Yes |  | Works perfectly, but needs the Nokia control type |
-| Guitar Hero 6 - Warriors of Rock | 240x320, 320x240  | | |  | Yes |  | Works perfectly |
+| GT Racing 2 - The Real Car Experience | 320x240  | | |  |  | Yes | Works perfectly |
+| Guitar Hero III | 240x320, 320x240  | | |  |  | Yes | Works perfectly, but needs the Nokia control type |
+| Guitar Hero 6 - Warriors of Rock | 240x320, 320x240  | | |  |  | Yes | Works perfectly |
 | Heroes Lore - Wind of Soltia | 320x240  | |  | Yes |  |  | Works, but the input sometimes has a big delay or repeat pattern to it |
 | Heroes Lore - Zero | 240x320, 320x240  | | |  |  | Yes | Works perfectly |
 | High Speed 3D |  320x240  | | Yes |  |  |  | Works up until the menu screen, then freezes on the loading right after it, console has errors on m3g.Appearance.setTexture() and m3g.Mesh.getAppearance() |
@@ -57,7 +57,6 @@ The current state of the games tested so far can be found below:
 | Modern Combat 2 - Black Pegasus | 320x240  | | |  |  | Yes  | Works perfectly |
 | Modern Combat 4 - Zero Hour | 320x240  | | |  |  | Yes | Works perfectly |
 | Motocross Trial Extreme | 320x240  | |  |  | Yes |  | Works great, but crashes after the trial start countdown if sfx is enabled |
-| Motocross Trial Extreme | 320x240  | | Yes |  |  |  | Crashes after the trial start countdown |
 | N.O.V.A. - Near Orbit Vanguard Alliance | 320x240  | |  |  |  | Yes | Works perfectly |
 | N.O.V.A. 3 | 320x240  | |  |  | Yes |  | Works almost perfectly, but some wav playback errors are thrown on the console |
 | Need For Speed - Most Wanted 2012 3D | 320x240  | Yes |  |  |  |  | Crashes at the first loading screen before the menu, throwing an ArrayIndexOutOfBoundsException at the console |
