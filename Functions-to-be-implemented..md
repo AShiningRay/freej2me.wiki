@@ -4,7 +4,7 @@
 
 ~~A few games such as Medal of Honor Airborne, NitroStreet Racing 2 and Asphalt Nitro crash when sound is enabled, so improvements to the audio subsystem need to be made.~~
 
-### Implement players for the "audio/amr" and "audio/mpeg" types (TODO)
+### Implement players for the "audio/amr" and "audio/mpeg" types
 
 Lots of games use those audio types for their files. For now, they aren't even played.
 
@@ -22,7 +22,7 @@ Not many games use this, but ContrTerrorism 3D - Episode 3 crashes on boot in Fr
 
 # Improve the emulator's 3D Rendering
 
-### Implement the m3g libraries for 3D rendering (TODO)
+### Implement the m3g libraries for 3D rendering
 
 Most 3D games use this library to render 3D graphics, so a working implementation of it would boost the emulator's compatibility immensely on 3D games.
 
