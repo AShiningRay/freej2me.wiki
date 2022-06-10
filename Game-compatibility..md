@@ -11,8 +11,8 @@ The current state of the games tested so far can be found below:
 | Asphalt - Urban GT 3D | 240x320 |  | Yes |  |  |  | No 3D objects are rendered |
 | Asphalt - Urban GT2 | 240x320 |  | Yes |  |  |  | Some elements are not rendered, with the main track road being an example |
 | Asphalt 3 - Street Rules 3D | 320x240 |  | Yes |  |  |  | 2D Elements are rendered, but nothing 3D shows up |
-| Asphalt 4 - Elite Racing | 240x320 |  |  |  |  | Yes | Works perfectly, including sound |
-| Asphalt 6 - Adrenaline | 320x240 |  |  |  |  | Yes | Works perfectly, including sound |
+| Asphalt 4 - Elite Racing | 240x320 |  |  |  |  | Yes | Works perfectly |
+| Asphalt 6 - Adrenaline | 320x240 |  |  |  |  | Yes | Works perfectly |
 | Asphalt Nitro  | 320x240, 240x320  |  |  | Yes |  |  | Enabling audio at the start makes it close, enabling only the music later on the menu is fine, but SFX also closes the game |
 | Assassin's Creed  | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Assassin's Creed Brotherhood | 320x240  |  |  |  |  | Yes | Works perfectly |
@@ -86,7 +86,7 @@ The current state of the games tested so far can be found below:
 | Tetris Revolution | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Thunder 2012 | 320x240  |  |  |  |  | Yes | Works perfectly, some lcdui.Image.getWidth() errors in the console, but doesn't affect the game |
 | TOCA Race Driver 3 3D | 320x240  |  | Yes |  |  | | Gets to the menu, but complains about the lack of a player for audio/amr, and shows a screen with the text "Your Handset needs to re-organize its memory. Please reload to continue play" when trying to load a track |
-| Tom Clancy's H.A.W.X. | 320x240  |  |  |  |  | Yes | Works perfectly. |
+| Tom Clancy's H.A.W.X. | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Tornado Mania! 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | Tower Bloxx Deluxe 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | X-Men Origins Wolverine | 240x320, 320x240  |  |  |  | Yes |  |  Nearly perfect, only some 3D objects in the loading screens aren't rendered |
