@@ -19,7 +19,7 @@ The current state of the games tested so far can be found below:
 | Assassin's Creed Brotherhood | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Assassin's Creed II | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Assassin's Creed III | 320x240  |  |  |  | Yes | | Works almost perfectly (complains about the lack of a player for audio/mpeg, possibly missing audio fx) |
-| Assassin's Creed Revelations | 320x240  |  |  |  | Yes | | Works almost perfectly (complains about the lack of a player for audio/wav, possibly missing audio fx)  |
+| Assassin's Creed Revelations | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | Asteroids | 320x240, 240x320  |  |  |  | | Yes | Works perfectly |
 | Block Breaker 3 Unlimited | 240x320, 320x240  |  |  |  | | Yes | Works perfectly |
 | Bomberman 3D Atomic | 240x320, 320x240  |  | Yes |  | | | Crashes while trying to load a stage |
@@ -41,8 +41,7 @@ The current state of the games tested so far can be found below:
 | Flatout 3D | 320x240  | Yes | |  | | | Crashes on boot with a StackOverflowError on lcdui.Display.setCurrent() |
 | Galaga X | 240x320, 320x240  | | |  | | Yes | Works Perfectly |
 | Galaxy on Fire 2 | 240x320  | | Yes |  | |  | Works Perfectly |
-| Galazer Deluxe | 240x320, 320x240  | | | Yes |  |  | Works well, complains at the lack of a player for audio/mpeg, no audio |
-| Galazer Deluxe | 240x320, 320x240  | | | Yes |  |  | Works almost perfectly, complains at the lack of a player for audio/mpeg, no audio |
+| Galazer Deluxe | 240x320, 320x240  | | |  | Yes |  | Works almost perfectly, complains at the lack of a player for audio/mpeg, no audio |
 | Gangstar - Crime City | 320x240  | | |  | Yes |  | Works perfectly |
 | Gangstar 2 - Kings of L.A. | 320x240  | | Yes |  |  |  | Gets to the menu, then crashes on the loading screen with a NullPointer on lcdui.Displayable.showNotify, could be the jar |
 | Gangstar 3 - Miami Vindication | 320x240  | | |  | Yes |  | Works perfectly, spams the console with "m_cheat:" followed by the five last movement keys pressed. |
@@ -53,7 +52,7 @@ The current state of the games tested so far can be found below:
 | Heroes Lore - Wind of Soltia | 320x240  | |  | Yes |  |  | Works, but the input sometimes has a big delay or repeat pattern to it |
 | Heroes Lore - Zero | 240x320, 320x240  | | |  |  | Yes | Works perfectly |
 | High Speed 3D |  320x240  | | Yes |  |  |  | Works up until the menu screen, then freezes on the loading right after it, console has errors on m3g.Appearance.setTexture() and m3g.Mesh.getAppearance() |
-| Jetboat 3D | 240x320, 320x240  | Yes |  |  |  |  | Freezes on the start logos, complains about the lack of a player for audio/mid, and spams many Unknown Source errors at lcdui.Canvas.repaint(), notifySetCurrent() and setCurrent()|
+| Jetboat 3D | 240x320, 320x240  | Yes |  |  |  |  | Freezes on the start logos, spams many Unknown Source errors at lcdui.Canvas.repaint(), notifySetCurrent() and setCurrent()|
 | Little Big City 2 | 240x320  | | |  | Yes |  | Works almost perfectly, complains about the lack of a player for audio/mpeg |
 | Modern Combat 2 - Black Pegasus | 320x240  | | |  |  | Yes  | Works perfectly |
 | Modern Combat 4 - Zero Hour | 320x240  | | |  |  | Yes | Works perfectly |
@@ -64,7 +63,7 @@ The current state of the games tested so far can be found below:
 | Need For Speed - Most Wanted 2012 3D | 320x240  | Yes |  |  |  |  | Crashes at the first loading screen before the menu, throwing an ArrayIndexOutOfBoundsException at the console |
 | Need For Speed - The Run | 240x320, 320x240  |  |  |  | Yes |  | Almost perfect, complains about the lack of a player for audio/amr |
 | NitroStreet Racing 2 | 240x320, 320x240  |  |  | Yes |  |  | Works well, but audio makes it crash on loading |
-| Pang | 240x320  |  |  |  | Yes |  | Works pretty well, some console spam and also complains about the lack of a player for Audio/midi |
+| Pang | 240x320  |  |  |  |  | Yes | Works pretty well, some minor console spam about key presses |
 | Pinball 3D Timeshock | 320x240  | Yes |  |  |  |  | Crashes at the initial loading screen with errors on multiple m3g functions as well as lcdui |
 | Plants vs. Zombies | 400x240(lanscape) Touch  | |  |  |  | Yes | Works Perfectly |
 | Powerboat Challenge | 240x320, 320x240  |  | Yes |  |  |  | Menus work, but doesn't render anything 3D |
