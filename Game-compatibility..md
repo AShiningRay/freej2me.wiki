@@ -87,6 +87,7 @@ The current state of the games tested so far can be found below:
 | Starblaster | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Star Invasion | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Tetris Revolution | 320x240  |  |  |  |  | Yes | Works perfectly |
+| The Sims 3 - World Adventures | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | Thunder 2012 | 320x240  |  |  |  |  | Yes | Works perfectly, some lcdui.Image.getWidth() errors in the console, but doesn't affect the game |
 | TOCA Race Driver 3 3D | 320x240  |  | Yes |  |  | | Gets to the menu, but complains about the lack of a player for audio/amr, and shows a screen with the text "Your Handset needs to re-organize its memory. Please reload to continue play" when trying to load a track |
 | Tom Clancy's H.A.W.X. | 320x240  |  |  |  |  | Yes | Works perfectly |
