@@ -33,7 +33,7 @@ The current state of the games tested so far can be found below:
 | Contra 4 | 240x320, 320x240  |  | |  | | Yes | Works perfectly |
 | ContrTerrorism 3D | 320x240  |  | |  | Yes | | Works almost perfectly  (complains about the lack of a player for audio/amr, possibly missing audio fx) |
 | ContrTerrorism 3D - Episode 2 | 320x240  |  | |  | | Yes | Works perfectly, console throws a few errors, but they have no effect in the game |
-| ContrTerrorism 3D - Episode 3 | 320x240  | Yes | |  | | | Crashes at boot, no info given beyond it sending a Destroyed Notification, J2ME_Loader asks for location permission when the game loads up, so maybe it's a hint as to what needs to be implemented |
+| ContrTerrorism 3D - Episode 3 | 240x320, 320x240  | Yes | |  | | | Crashes at boot, no info given beyond it sending a Destroyed Notification, J2ME_Loader asks for location permission when the game loads up, so maybe it's a hint as to what needs to be implemented |
 | Crash of the Titans | 320x240  |  | |  | | Yes | Works perfectly. |
 | Deep 3D | 240x320  | | Yes |  | | | Gets to the menus but doesn't render any 3D elements, also complains at the lack of a player for audio/amr |
 | Doodle Escape | 320x240  | |  |  | | Yes | Works perfectly, there's no audio, but the game doesn't have an option to enable it, and nothing pops up in the console so i'll assume it doesn't have sound |
