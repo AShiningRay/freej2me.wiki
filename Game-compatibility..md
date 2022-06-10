@@ -90,5 +90,6 @@ The current state of the games tested so far can be found below:
 | Tom Clancy's H.A.W.X. | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Tornado Mania! 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | Tower Bloxx Deluxe 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
+| Turok | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | X-Men Origins Wolverine | 240x320, 320x240  |  |  |  | Yes |  |  Nearly perfect, only some 3D objects in the loading screens aren't rendered |
 | Zombie Infection | 320x240  |  |  |  |  | Yes |  Works perfectly |
