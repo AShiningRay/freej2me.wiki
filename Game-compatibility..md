@@ -45,8 +45,8 @@ The current state of the games tested so far can be found below:
 | Galaga X | 240x320, 320x240  | | |  | | Yes | Works Perfectly |
 | Galaxy on Fire 2 (3D) | 240x320  | | Yes |  | |  | Works well up to the menu, then doesn't render 3D objects |
 | Galazer Deluxe | 240x320, 320x240  | | |  | Yes |  | Works almost perfectly, complains at the lack of a player for audio/mpeg, no audio |
-| Gangstar - Crime City | 320x240  | | |  |  | Yes | Works perfectly |
-| Gangstar 2 - Kings of L.A. | 240x320, 320x240  | |  |  |  | Yes | 240x320 works perfectly, 320x240 crashes trying to load the map, but it does that on basically any emulator i tested |
+| Gangstar - Crime City | 320x240  | | |  |  | Yes | Works perfectly, requires the Nokia control scheme |
+| Gangstar 2 - Kings of L.A. | 240x320, 320x240  | |  |  |  | Yes | 240x320 works perfectly, 320x240 crashes trying to load the map, but it does that on basically any emulator i tested. Requires the Nokia control scheme |
 | Gangstar 3 - Miami Vindication | 320x240  | | |  |  | Yes | Works perfectly, spams the console with "m_cheat:" followed by the five last movement keys pressed. |
 | Gangstar Rio - City of Saints | 320x240  | | |  | Yes |  | Works almost perfectly, music playback is a bit wonky |
 | God of War - Betrayal | 320x240  | | |  |  | Yes | Works perfectly |
