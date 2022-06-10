@@ -10,7 +10,7 @@ The current state of the games tested so far can be found below:
 | Asphalt - Urban GT | 240x320 | |  |  |  | Yes | Graphics, controls and audio work as they should |
 | Asphalt - Urban GT 3D | 240x320 |  | Yes |  |  |  | No 3D objects are rendered |
 | Asphalt - Urban GT2 | 240x320 |  | Yes |  |  |  | Some elements are not rendered, with the main track road being an example |
-| Asphalt 3 - Street Rules 3D | 320x240 |  |  |  |  | Yes | Works perfectly, but requires the Nokia control scheme |
+| Asphalt 3 - Street Rules | 320x240 |  |  |  |  | Yes | Works perfectly, but requires the Nokia control scheme |
 | Asphalt 3 - Street Rules 3D | 320x240 |  | Yes |  |  |  | 2D Elements are rendered, but nothing 3D shows up |
 | Asphalt 4 - Elite Racing | 240x320 |  |  |  |  | Yes | Works perfectly |
 | Asphalt 6 - Adrenaline | 320x240 |  |  |  |  | Yes | Works perfectly |
