@@ -16,7 +16,7 @@ The current state of the games tested so far can be found below:
 | Asphalt 3 - Street Rules 3D | 320x240 |  | Yes |  |  |  | 2D Elements are rendered, but nothing 3D shows up |
 | Asphalt 4 - Elite Racing | 240x320 |  |  |  |  | Yes | Works perfectly |
 | Asphalt 6 - Adrenaline | 320x240 |  |  |  |  | Yes | Works perfectly |
-| Asphalt Nitro  | 320x240, 240x320  |  |  | Yes |  |  | Enabling audio at the start makes it close, enabling only the music later on the menu is fine, but SFX also closes the game |
+| Asphalt Nitro  | 320x240, 240x320  |  |  |  | Yes |  | Almost perfect, complains about the lack of a player for audio/mpeg |
 | Assassin's Creed  | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Assassin's Creed Brotherhood | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Assassin's Creed II | 320x240  |  |  |  |  | Yes | Works perfectly |
@@ -61,17 +61,17 @@ The current state of the games tested so far can be found below:
 | High Speed 3D |  320x240  | | Yes |  |  |  | Works up until the menu screen, then freezes on the loading right after it, console has errors on m3g.Appearance.setTexture() and m3g.Mesh.getAppearance() |
 | Jetboat 3D | 240x320, 320x240  | Yes |  |  |  |  | Freezes on the start logos, spams many Unknown Source errors at lcdui.Canvas.repaint(), notifySetCurrent() and setCurrent()|
 | Little Big City 2 | 240x320  | | |  | Yes |  | Works almost perfectly, complains about the lack of a player for audio/mpeg |
-| Medal of Honor Airborne 2D | 240x320  | | |  | Yes |   | Almost perfect. Some wav sfx crash the game, so disable audio in those cases |
+| Medal of Honor Airborne 2D | 240x320  | | |  | Yes |   | Almost perfect. Complains about the lack of a player for audio/amr |
 | Micro Counter Strike | 240x320  |  | Yes |  |  |   | Crashes on the match's load screen because of a m3g.Group.addChild() error |
 | Modern Combat 2 - Black Pegasus | 320x240  | | |  |  | Yes  | Works perfectly |
 | Modern Combat 4 - Zero Hour | 320x240  | | |  |  | Yes | Works perfectly |
 | Moto GP 08 | 240x320  | | |  |  | Yes | Works perfectly |
-| Motocross Trial Extreme | 320x240  | |  |  | Yes |  | Works great, but crashes after the trial start countdown if sfx is enabled |
+| Motocross Trial Extreme | 320x240  | |  |  | Yes |  | Works great, but can't find some audio streams |
 | N.O.V.A. - Near Orbit Vanguard Alliance | 320x240  | |  |  |  | Yes | Works perfectly |
 | N.O.V.A. 3 | 320x240  | |  |  | Yes |  | Works almost perfectly, but some wav playback errors are thrown on the console |
 | Need For Speed - Most Wanted 2012 3D | 320x240  | Yes |  |  |  |  | Crashes at the first loading screen before the menu, throwing an ArrayIndexOutOfBoundsException at the console |
 | Need For Speed - The Run | 240x320, 320x240  |  |  |  | Yes |  | Almost perfect, complains about the lack of a player for audio/amr |
-| NitroStreet Racing 2 | 240x320, 320x240  |  |  | Yes |  |  | Works well, but audio makes it crash on loading |
+| NitroStreet Racing 2 | 240x320, 320x240  |  |  |  | Yes |  | Almost perfect, can't find some audio streams |
 | Pang | 240x320  |  |  |  |  | Yes | Works pretty well, some minor console spam about key presses |
 | Pinball 3D Timeshock | 320x240  | Yes |  |  |  |  | Crashes at the initial loading screen with errors on multiple m3g functions as well as lcdui |
 | Plants vs. Zombies | 400x240(lanscape) Touch  | |  |  |  | Yes | Works Perfectly |
@@ -103,5 +103,5 @@ The current state of the games tested so far can be found below:
 | Tornado Mania! 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | Tower Bloxx Deluxe 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | Turok | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
-| X-Men Origins Wolverine | 240x320, 320x240  |  |  |  | Yes |  |  Nearly perfect, only some 3D objects in the loading screens aren't rendered |
+| X-Men Origins Wolverine | 240x320, 320x240  |  |  |  |  | Yes |  Works perfectly |
 | Zombie Infection | 320x240  |  |  |  |  | Yes |  Works perfectly |
