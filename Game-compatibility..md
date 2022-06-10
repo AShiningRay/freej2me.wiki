@@ -7,6 +7,7 @@ The current state of the games tested so far can be found below:
 | 3D Formula Extreeme! | 240x320 |  | Yes |  |  |  | Freezes during the first loading screen |
 | Alien Shooter 3D  | 240x320  |  |  |  |  | Yes | Does not rely on the emulator's incomplete 3D implementation, so it works absolutely fine |
 | Arcadius  | 240x320 (portrait 320x240) | |  | Yes | |  | Some 2D elements do not render, like the background (Tiled Layer pops up in the java console). Most 2D elements in the menus are partially cutoff |
+| Art of War 2 - Liberation of Peru  | 240x320 | |  |  | | Yes | Works perfectly |
 | Asphalt - Urban GT | 240x320 | |  |  |  | Yes | Graphics, controls and audio work as they should |
 | Asphalt - Urban GT 3D | 240x320 |  | Yes |  |  |  | No 3D objects are rendered |
 | Asphalt - Urban GT2 | 240x320 |  | Yes |  |  |  | Some elements are not rendered, with the main track road being an example |
