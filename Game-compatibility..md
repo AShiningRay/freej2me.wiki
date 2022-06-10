@@ -7,6 +7,7 @@ The current state of the games tested so far can be found below:
 | 3D Formula Extreeme! | 240x320 |  | Yes |  |  |  | Freezes during the first loading screen |
 | Alien Shooter 3D  | 240x320  |  |  |  |  | Yes | Does not rely on the emulator's incomplete 3D implementation, so it works absolutely fine |
 | Arcadius  | 240x320 (portrait 320x240) | |  | Yes | |  | Some 2D elements do not render, like the background (Tiled Layer pops up in the java console). Most 2D elements in the menus are partially cutoff |
+| Art of War  | 320x240 | |  |  | | Yes | Works perfectly |
 | Art of War 2 - Liberation of Peru  | 240x320 | |  |  | | Yes | Works perfectly |
 | Asphalt - Urban GT | 240x320 | |  |  |  | Yes | Graphics, controls and audio work as they should |
 | Asphalt - Urban GT 3D | 240x320 |  | Yes |  |  |  | No 3D objects are rendered |
@@ -22,6 +23,7 @@ The current state of the games tested so far can be found below:
 | Assassin's Creed III | 320x240  |  |  |  | Yes | | Works almost perfectly (complains about the lack of a player for audio/mpeg, possibly missing audio fx) |
 | Assassin's Creed Revelations | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | Asteroids | 320x240, 240x320  |  |  |  | | Yes | Works perfectly |
+| Bionic Commando Rearmed | 240x320 |  |  |  |  | Yes | Works perfectly, but requires the Nokia control scheme |
 | Block Breaker 3 Unlimited | 240x320, 320x240  |  |  |  | | Yes | Works perfectly |
 | Bomberman 3D Atomic | 240x320, 320x240  |  | Yes |  | | | Crashes while trying to load a stage |
 | Bomberman Deluxe | 240x320  |  |  |  | | Yes | Works perfectly |
@@ -47,6 +49,7 @@ The current state of the games tested so far can be found below:
 | Gangstar 2 - Kings of L.A. | 320x240  | | Yes |  |  |  | Gets to the menu, then crashes on the loading screen with a NullPointer on lcdui.Displayable.showNotify, could be the jar |
 | Gangstar 3 - Miami Vindication | 320x240  | | |  |  | Yes | Works perfectly, spams the console with "m_cheat:" followed by the five last movement keys pressed. |
 | Gangstar Rio - City of Saints | 320x240  | | |  | Yes |  | Works almost perfectly, music playback is a bit wonky |
+| God of War - Betrayal | 320x240  | | |  |  | Yes | Works perfectly |
 | GT Racing 2 - The Real Car Experience | 320x240  | | |  |  | Yes | Works perfectly |
 | Guitar Hero III | 240x320, 320x240  | | |  |  | Yes | Works perfectly, but needs the Nokia control type |
 | Guitar Hero 6 - Warriors of Rock | 240x320, 320x240  | | |  |  | Yes | Works perfectly |
