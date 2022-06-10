@@ -38,6 +38,7 @@ The current state of the games tested so far can be found below:
 | Deep 3D | 240x320  | | Yes |  | | | Gets to the menus but doesn't render any 3D elements, also complains at the lack of a player for audio/amr |
 | Doodle Escape | 320x240  | |  |  | | Yes | Works perfectly, there's no audio, but the game doesn't have an option to enable it, and nothing pops up in the console so i'll assume it doesn't have sound |
 | DOOM RPG | 240x320,320x240  | | |  | | Yes | Works Perfectly |
+| DOOM II RPG | 240x320 | | |  | | Yes | Works Perfectly |
 | Driver San Francisco | 240x320, 320x240  | | |  | | Yes | Works Perfectly |
 | Elven Chronicles | 320x240  | | |  | | Yes | Works Perfectly |
 | Fast and Furious 6 | 240x320, 320x240  | | |  | | Yes | Works Perfectly |
