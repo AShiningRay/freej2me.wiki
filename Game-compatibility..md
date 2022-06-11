@@ -5,6 +5,7 @@ The current state of the games tested so far can be found below:
 | Game Name | Screen resolution | Crashes on boot | Ingame | Playable | Mostly Perfect| Perfect | Description |
 | --------- | ----------------- | --------------- | ------ | -------- | ------------- | ------- | ----------- |
 | 3D Formula Extreeme! | 240x320 |  | Yes |  |  |  | Freezes during the first loading screen |
+| Age of Empires 3 - The Asian Dynasties  | 240x320  |  |  |  |  | Yes | Pretty much perfect |
 | Alien Shooter 3D  | 240x320  |  |  |  |  | Yes | Does not rely on the emulator's incomplete 3D implementation, so it works absolutely fine |
 | Arcadius  | 240x320 (portrait 320x240) | |  | Yes | |  | Some 2D elements do not render, like the background (Tiled Layer pops up in the java console). Most 2D elements in the menus are partially cutoff |
 | Art of War  | 320x240 | |  |  | | Yes | Works perfectly |
@@ -60,7 +61,10 @@ The current state of the games tested so far can be found below:
 | Heroes Lore - Zero | 240x320, 320x240  | | |  |  | Yes | Works perfectly |
 | High Speed 3D |  320x240  | | Yes |  |  |  | Works up until the menu screen, then freezes on the loading right after it, console has errors on m3g.Appearance.setTexture() and m3g.Mesh.getAppearance() |
 | Jetboat 3D | 240x320, 320x240  | Yes |  |  |  |  | Freezes on the start logos, spams many Unknown Source errors at lcdui.Canvas.repaint(), notifySetCurrent() and setCurrent()|
+| Johnny Crash Does Texas | 240x320  |  | Yes |  |  |  | Seems to work fine, but performance is abysmal |
+| Kamikaze Robots | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Little Big City 2 | 240x320  | | |  | Yes |  | Works almost perfectly, complains about the lack of a player for audio/mpeg |
+| Madagasacar 2 - Escape to Africa | 240x320  | | |  |  | Yes  | Works perfectly |
 | Medal of Honor Airborne 2D | 240x320  | | |  | Yes |   | Almost perfect. Complains about the lack of a player for audio/amr |
 | Micro Counter Strike | 240x320  |  | Yes |  |  |   | Crashes on the match's load screen because of a m3g.Group.addChild() error |
 | Modern Combat 2 - Black Pegasus | 320x240  | | |  |  | Yes  | Works perfectly |
@@ -70,19 +74,23 @@ The current state of the games tested so far can be found below:
 | N.O.V.A. - Near Orbit Vanguard Alliance | 320x240  | |  |  |  | Yes | Works perfectly |
 | N.O.V.A. 3 | 320x240  | |  |  | Yes |  | Works almost perfectly, but some wav playback errors are thrown on the console |
 | Need For Speed - Most Wanted 2012 3D | 320x240  | Yes |  |  |  |  | Crashes at the first loading screen before the menu, throwing an ArrayIndexOutOfBoundsException at the console |
+| Need For Speed - Pro Street 3D | 240x320  |  | Yes |  |  |  | Gets to the menu, then crashes with an error on m3g.Node.getParent() when trying to load a quick match |
 | Need For Speed - The Run | 240x320, 320x240  |  |  |  | Yes |  | Almost perfect, complains about the lack of a player for audio/amr |
 | NitroStreet Racing 2 | 240x320, 320x240  |  |  |  | Yes |  | Almost perfect, can't find some audio streams |
 | Pang | 240x320  |  |  |  |  | Yes | Works pretty well, some minor console spam about key presses |
+| Phantom Spider 3D | 240x320  | Yes |  |  |  |  | Crashes at the start with "lang.en-US Not Found" on the console |
 | Pinball 3D Timeshock | 320x240  | Yes |  |  |  |  | Crashes at the initial loading screen with errors on multiple m3g functions as well as lcdui |
 | Plants vs. Zombies | 400x240(lanscape) Touch  | |  |  |  | Yes | Works Perfectly |
 | Powerboat Challenge | 240x320, 320x240  |  | Yes |  |  |  | Menus work, but doesn't render anything 3D |
 | Prince of Persia - The Two Thrones | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Pyramid Bloxx | 240x320, 320x240  | |  |  |  | Yes | Works Perfectly |
+| Racing Fever GT 3D | 240x320, 320x240  |  | Yes |  |  |  | Menus work, but crashes with "java.lang: Cannot invoke e.a()" on the emulator screen while trying to load the actual game |
 | R.U.S.H | 240x320, 320x240  |  | Yes |  |  |  | Menus work, but throws a NullPointerException at Vector.size i Canvas repaint() while trying to load the actual game |
 | Rally Master Pro | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | Real Football 2018 | 320x240  | Yes |  |  |  |  | Freezes at the initial loading screen |
 | Ridge Racer Drift | 320x240  |  |  |  | Yes |  | Works almost perfectly, narrator countdown is duplicated for some reason |
 | 魔兽远征-恶魔猎手觉醒 (RPG Warcraft) | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly. |
+| Saints Row 2 | 240x320  |  |  |  | Yes |  | Works almost perfectly, complains about the lack of a player for "audio/amr" |
 | Sega Rally 3D |  320x240  | Yes |  |  |  |  | White Screen after the audio selection screen |
 | Shadow of Egypt 3D | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | Shadow Walker | 240x320  |  |  |  |  | Yes | Works perfectly |
@@ -96,12 +104,14 @@ The current state of the games tested so far can be found below:
 | Starblaster | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Star Invasion | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Tetris Revolution | 320x240  |  |  |  |  | Yes | Works perfectly |
+| The Sims 3 - Ambitions | 240x320  |  |  |  |  | Yes | Works perfectly |
 | The Sims 3 - World Adventures | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | Thunder 2012 | 320x240  |  |  |  |  | Yes | Works perfectly, some lcdui.Image.getWidth() errors in the console, but doesn't affect the game |
 | TOCA Race Driver 3 3D | 320x240  |  | Yes |  |  | | Gets to the menu, but complains about the lack of a player for audio/amr, and shows a screen with the text "Your Handset needs to re-organize its memory. Please reload to continue play" when trying to load a track |
 | Tom Clancy's H.A.W.X. | 320x240  |  |  |  |  | Yes | Works perfectly |
 | Tornado Mania! 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | Tower Bloxx Deluxe 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
+| Tropical Madness | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Turok | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
 | X-Men Origins Wolverine | 240x320, 320x240  |  |  |  |  | Yes |  Works perfectly |
 | Zombie Infection | 320x240  |  |  |  |  | Yes |  Works perfectly |
