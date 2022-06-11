@@ -113,5 +113,6 @@ The current state of the games tested so far can be found below:
 | Tower Bloxx Deluxe 3D | 240x320, 320x240  |  | Yes |  |  |  |  Menus work, but doesn't render anything 3D|
 | Tropical Madness | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Turok | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
+| Wolfenstein RPG | 320x240  |  |  |  |  | Yes | Works perfectly |
 | X-Men Origins Wolverine | 240x320, 320x240  |  |  |  |  | Yes |  Works perfectly |
 | Zombie Infection | 320x240  |  |  |  |  | Yes |  Works perfectly |
