@@ -54,6 +54,7 @@ The current state of the games tested so far can be found below:
 | Gangstar 3 - Miami Vindication | 320x240  | | |  |  | Yes | Works perfectly, spams the console with "m_cheat:" followed by the five last movement keys pressed. |
 | Gangstar Rio - City of Saints | 320x240  | | |  | Yes |  | Works almost perfectly, music playback is a bit wonky |
 | God of War - Betrayal | 320x240  | | |  |  | Yes | Works perfectly |
+| Grand Theft Auto IV Mobile | 240x320  | | |  | Yes |  | Works almost perfectly, can't play audio/amr files |
 | GT Racing 2 - The Real Car Experience | 320x240  | | |  |  | Yes | Works perfectly |
 | Guitar Hero III | 240x320, 320x240  | | |  |  | Yes | Works perfectly, but needs the Nokia control type |
 | Guitar Hero 6 - Warriors of Rock | 240x320, 320x240  | | |  |  | Yes | Works perfectly |
