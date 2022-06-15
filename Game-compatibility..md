@@ -65,9 +65,11 @@ The current state of the games tested so far can be found below:
 | Johnny Crash Does Texas | 240x320  |  | Yes |  |  |  | Seems to work fine, but performance is abysmal |
 | Kamikaze Robots | 240x320  |  |  |  |  | Yes | Works perfectly |
 | Little Big City 2 | 240x320  | | |  | Yes |  | Works almost perfectly, complains about the lack of a player for audio/mpeg |
+| Lumines - Block Challenge | 240x320, 352x416  | | |  |  | Yes | Works perfectly |
 | Madagasacar 2 - Escape to Africa | 240x320  | | |  |  | Yes  | Works perfectly |
 | Medal of Honor Airborne 2D | 240x320  | | |  | Yes |   | Almost perfect. Complains about the lack of a player for audio/amr |
 | Micro Counter Strike | 240x320  |  | Yes |  |  |   | Crashes on the match's load screen because of a m3g.Group.addChild() error |
+| Mission Impossible III | 320x240, 352x416  |  | Yes |  |  |   | Crashes after the intro screens with ArrayIndexOutOfBounds on the lcdui.Canvas.repaint() |
 | Modern Combat 2 - Black Pegasus | 320x240  | | |  |  | Yes  | Works perfectly |
 | Modern Combat 4 - Zero Hour | 320x240  | | |  |  | Yes | Works perfectly |
 | Moto GP 08 | 240x320  | | |  |  | Yes | Works perfectly |
@@ -107,6 +109,7 @@ The current state of the games tested so far can be found below:
 | Tetris Revolution | 320x240  |  |  |  |  | Yes | Works perfectly |
 | The Sims 3 - Ambitions | 240x320  |  |  |  |  | Yes | Works perfectly |
 | The Sims 3 - World Adventures | 240x320, 320x240  |  |  |  |  | Yes | Works perfectly |
+| The Overtaker 3D | 352x416  |  |  |  |  | Yes | Works perfectly |
 | Thunder 2012 | 320x240  |  |  |  |  | Yes | Works perfectly, some lcdui.Image.getWidth() errors in the console, but doesn't affect the game |
 | TOCA Race Driver 3 3D | 320x240  |  | Yes |  |  | | Gets to the menu, but complains about the lack of a player for audio/amr, and shows a screen with the text "Your Handset needs to re-organize its memory. Please reload to continue play" when trying to load a track |
 | Tom Clancy's H.A.W.X. | 320x240  |  |  |  |  | Yes | Works perfectly |
