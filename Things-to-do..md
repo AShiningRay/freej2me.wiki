@@ -1,3 +1,11 @@
+# Implement screen rotation in FreeJ2ME's awt (maybe also sdl) frontend.
+
+While the retroarch core can rotate its screen to be able play some touch-based games (and also a few that use something like 240x320 but in landscape, becoming 320x240), the awt frontend (and possibly the sdl one) do not.
+
+# Make the Retroarch core build natively to Windows.
+
+Currently, the core only builds on windows with the help of MinGW and a few other unix/GNU tools such as cygwin. But this is far from ideal and is prone to cause problems in Retroarch, that fails to load the windows core due to the heavy reliance on unix calls such as fork() and pipe().
+
 # Audio subsystem patches
 
 ### Improve the audio emulation to prevent game crashes (DONE)
