@@ -8,9 +8,9 @@ Currently, the core only builds on windows with the help of MinGW and a few othe
 
 # Audio subsystem patches
 
-### Improve the audio emulation to prevent game crashes (DONE)
+### ~~Improve the audio emulation to prevent game crashes~~ (DONE)
 
-~~A few games such as Medal of Honor Airborne, NitroStreet Racing 2 and Asphalt Nitro crash when sound is enabled, so improvements to the audio subsystem need to be made.~~
+A few games such as Medal of Honor Airborne, NitroStreet Racing 2 and Asphalt Nitro crash when sound is enabled, so improvements to the audio subsystem need to be made.
 
 ### Implement players for the "audio/amr" and "audio/mpeg" types
 
@@ -19,13 +19,17 @@ Lots of games use those audio types for their files. For now, they aren't even p
 
 # Add missing functions needed by some games.
 
-### Implement or stub a few more internet and Bluetooth connectivity functions
+### ~~Implement or stub the rest of JSR082 (Bluetooth and OBEX)~~ (DONE)
 
-Some games use internet and bluetooth connectivity, most only check if the support is there, but nonetheless, if the files aren't present, the emulator usually crashes.
+Some games use bluetooth connectivity, most only check if the support is there, but nonetheless if the files aren't present, FreeJ2ME usually crashes.
 
-### Implement or stub some location services
+### Implement or stub JSR172 (Web services API)
 
-Not many games use this, but ContrTerrorism 3D - Episode 3 crashes on boot in FreeJ2ME and makes J2ME_Loader ask for location permission, so there should be some kind of library for that in J2ME.
+Same as JSR082, some games usually only check if support for this JSR is present, crashing otherwise. Can probably be stubbed too.
+
+### Implement or stub JSR179 (Location API)
+
+Not many games use this, but ContrTerrorism 3D - Episode 3 crashes on boot in FreeJ2ME and makes J2ME_Loader ask for location permission (also seems to use internet APIs to some extent), so there should be some kind of library for that in J2ME.
 
 
 # Improve the emulator's 3D Rendering
