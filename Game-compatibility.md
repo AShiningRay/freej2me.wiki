@@ -21,7 +21,7 @@ Air Combat 3D | 176x220, 240x320 | Ingame | Works fine, but many inputs don’t 
 Air War 3D | 240x320 | Ingame | Works fine until after the menus, where loading a 3D Scene fails with javax.microedition.m3g.Node.setRenderingEnable()
 Alien Shooter 3D | 240x320 | Perfect | Does not rely on the emulator's incomplete 3D implementation, so it works absolutely fine
 Alpha Wing 2 | 240x320, 320x240 | Ingame | Has some screen repaint issues in the intro, but can be skipped right into the title screen, which triggers a full repaint. After selecting the ship, the game crashes with a m3g.Node.getParent() error.
-反恐尖兵 (Anti-terrorist Spiker - Counter Striker) [Metal Slug Clone] | 320x240 | Perfect | Works perfectly, but spams the console with text during gameplay
+反恐尖兵 (Anti-terrorist Spike - Counter Striker) [Metal Slug Clone] | 320x240 | Perfect | Works perfectly, but spams the console with text during gameplay
 Arcadius | 240x320 (portrait 320x240) | Playable | Some 2D elements do not render, like the background (Tiled Layer pops up in the java console). Most 2D elements in the menus are partially cutoff. Default rotation as 240x320 works fine
 Armor Hero | 240x320 | Perfect | Works perfectly
 Art of War | 320x240 | Perfect | Works perfectly
