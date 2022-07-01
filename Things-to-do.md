@@ -34,7 +34,7 @@ Not many games use this, but ContrTerrorism 3D - Episode 3 crashes on boot in Fr
 
 # Improve the emulator's 3D Rendering
 
-### Implement the m3g libraries for 3D rendering
+### Implement the JSR184 m3g libraries for 3D rendering
 
 Most 3D games use this library to render 3D graphics, so a working implementation of it would boost the emulator's compatibility immensely on 3D games.
 
