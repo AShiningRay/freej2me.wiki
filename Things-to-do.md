@@ -19,9 +19,17 @@ Lots of games use those audio types for their files. For now, they aren't even p
 
 # Add missing functions needed by some games.
 
+### ~~Implement or stub part of JSR 075 (FileConnection)~~ (DONE)
+
+A bit rare, but games like the 320x240 version of Asphalt Nitro need FileConnection, otherwise they crash before even reaching the menu.
+
+### Implement or stub the rest of JSR 075 (PIM)
+
+I didn't find a game that depends on PIM as of yet, but having JSR 075 present as a whole even with some parts stubbed should benefit games that weren't tested yet.
+
 ### ~~Implement or stub the rest of JSR082 (Bluetooth and OBEX)~~ (DONE)
 
-Some games use bluetooth connectivity, most only check if the support is there, but nonetheless if the files aren't present, FreeJ2ME usually crashes.
+Some games use a few bluetooth connectivity classes not found in FreeJ2ME previously, most only check if the support is there, but nonetheless if the files aren't present, FreeJ2ME usually crashes.
 
 ### Implement or stub JSR172 (Web services API)
 
