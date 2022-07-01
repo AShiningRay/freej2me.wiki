@@ -2,7 +2,7 @@ The current state of the games tested so far can be found below:
 
 # Compatibility statistics
 
-Data table | Crashes on boot | Ingame | Playable | Mostly Perfect | Perfect | \\ | Playable+ | Games in Total
+Data table | Problems booting | Ingame | Playable | Minor issues | Perfect | \\ | Playable+ | Games in Total
 -- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--:
 Amount of games on each state: | 12 | 32 | 3 | 30 | 98 |   | 131 | 175
 Percentage of games on each state: | 6,86% | 18,29% | 1,71% | 17,14% | 56,00% |   | 74,86% | 100,00%
