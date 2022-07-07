@@ -23,7 +23,7 @@ Lots of games use those audio types for their files. For now, they aren't even p
 
 A bit rare, but games like the 320x240 version of Asphalt Nitro need FileConnection, otherwise they crash before even reaching the menu.
 
-### Implement or stub the rest of JSR 075 (PIM)
+### ~~Implement or stub the rest of JSR 075 (PIM)~~ (DONE)
 
 I didn't find a game that depends on PIM as of yet, but having JSR 075 present as a whole even with some parts stubbed should benefit games that weren't tested yet.
 
@@ -39,6 +39,13 @@ Same as JSR082, some games usually only check if support for this JSR is present
 
 Not many games use this, but ContrTerrorism 3D - Episode 3 crashes on boot in FreeJ2ME and makes J2ME_Loader ask for location permission (also seems to use internet APIs to some extent), so there should be some kind of library for that in J2ME.
 
+### Implement or stub JSR211 (Content Handler API)
+
+Another one that i didn't find a game that uses it, but it's still part of the J2ME spec nonetheless.
+
+### Implement or stub JSR234 (Advanced Multimedia Supplements- AMMS API)
+
+Although i also didn't find a game that explicitly needs this, having a more complete J2ME spec support is still beneficial to FreeJ2ME.
 
 # Improve the emulator's 3D Rendering
 
