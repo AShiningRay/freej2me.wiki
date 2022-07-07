@@ -49,7 +49,7 @@ Although i also didn't find a game that explicitly needs this, having a more com
 
 # Improve the emulator's 3D Rendering
 
-### Implement the JSR184 m3g libraries for 3D rendering
+### Implement the JSR184 (M3G 1.1) libraries for 3D rendering
 
 Most 3D games use this library to render 3D graphics, so a working implementation of it would boost the emulator's compatibility immensely on 3D games.
 
