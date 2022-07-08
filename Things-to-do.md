@@ -8,9 +8,9 @@
 
 ### Expose the core configs to the frontend, allowing screen res, rotation, FPS, etc. to be changed. (Needs to be rewritten to some extent, isn't very clean as is, and requiring a core restart for every small change in the core config is far from ideal)
 
-### ~~Improve the frontend's emulated pointer~~ (DONE, not sent to the main repo yet)
+### ~~Improve the frontend's emulated pointer's speed, analog mapping and animations~~ (DONE, not sent to the main repo yet)
 
-### Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors.
+### ~~Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors~~ (DONE, not sent to the main repo yet)
 
 ### Add some extra pointer visuals for games that might use it as a crosshair for example.
 
