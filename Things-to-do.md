@@ -1,3 +1,22 @@
+# Improve FreeJ2ME's libretro frontend
+
+### ~~Prevent the frontend from closing when the core is also closed~~ (DONE)
+
+### ~~Expose the input data to the core, allowing remaps and giving the user more info on what each key does~~ (DONE)
+
+### ~~Update the config and save paths to allow both the libretro and the other frontends to save correctly~~ (DONE, not merged in the main repo yet)
+
+### Expose the core configs to the frontend, allowing screen res, rotation, FPS, etc. to be changed. (Needs to be rewritten to some extent, isn't very clean as is, and requiring a core restart for every small change in the core config is far from ideal)
+
+### ~~Improve the frontend's emulated pointer~~ (DONE, not sent to the main repo yet)
+
+### Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors.
+
+### Add some extra pointer visuals for games that might use it as a crosshair for example.
+
+### Find a way of allowing the core to log its output in the libretro frontend, and expose a config for it.
+
+
 # Implement screen rotation in FreeJ2ME's awt (maybe also sdl) frontend.
 
 While the retroarch core can rotate its screen to be able play some touch-based games (and also a few that use something like 240x320 but in landscape, becoming 320x240), the awt frontend (and possibly the sdl one) do not.
@@ -5,6 +24,7 @@ While the retroarch core can rotate its screen to be able play some touch-based 
 # Make the Retroarch core build natively to Windows.
 
 Currently, the core only builds on windows with the help of MinGW and a few other unix/GNU tools such as cygwin. But this is far from ideal and is prone to cause problems in Retroarch, that fails to load the windows core due to the heavy reliance on unix calls such as fork() and pipe().
+
 
 # Audio subsystem patches
 
