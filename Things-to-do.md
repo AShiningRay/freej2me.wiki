@@ -17,7 +17,7 @@
 ### Find a way of allowing the core to log its output in the libretro frontend, and expose a config for it.
 
 
-# Implement screen rotation in FreeJ2ME's awt (maybe also sdl) frontend.
+# ~~Implement screen rotation in FreeJ2ME's awt (maybe also sdl) frontend.~~ (DONE)
 
 While the retroarch core can rotate its screen to be able play some touch-based games (and also a few that use something like 240x320 but in landscape, becoming 320x240), the awt frontend (and possibly the sdl one) do not.
 
