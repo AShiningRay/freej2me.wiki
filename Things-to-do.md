@@ -12,6 +12,8 @@
 
 ### ~~Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors~~ (DONE, not sent to the main repo yet)
 
+### Revamp the way core settings are updated. Currently the core requires a restart in order to apply changes like rotation, phone keylayout, etc. due to the way it's implemented. Idea: On the function that gets the core options from the frontend "check_variables()", find a way of packing all of the options and sending them through the pipes with a distinct size, so that the java app can detect it and call the config update function to change most of those settings without needing to restart.
+
 ### Add some extra pointer visuals for games that might use it as a crosshair for example.
 
 ### Find a way of allowing the core to log its output in the libretro frontend, and expose a config for it.
