@@ -6,15 +6,17 @@
 
 ### ~~Update the config and save paths to allow both the libretro and the other frontends to save correctly~~ (DONE, not merged in the main repo yet)
 
-### Expose the core configs to the frontend, allowing screen res, rotation, FPS, etc. to be changed. (Needs to be rewritten to some extent, isn't very clean as is, and requiring a core restart for every small change in the core config is far from ideal)
+### ~~Expose the core configs to the frontend, allowing screen res, rotation, FPS, etc. to be changed.~~ (DONE, Rewritten and works, but won't be pushed as a PR to the main repo yet).
 
 ### ~~Improve the frontend's emulated pointer's speed, analog mapping and animations~~ (DONE, not sent to the main repo yet)
 
 ### ~~Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors~~ (DONE, not sent to the main repo yet)
 
-### Revamp the way core settings are updated. Currently the core requires a restart in order to apply changes like rotation, phone keylayout, etc. due to the way it's implemented. Idea: On the function that gets the core options from the frontend "check_variables()", find a way of packing all of the options and sending them through the pipes with a distinct size, so that the java app can detect it and call the config update function to change most of those settings without needing to restart.
+### Expose the audio on/off config to the frontend as well, some games currently only boot or work well with sound disabled
 
-### Add some extra pointer visuals for games that might use it as a crosshair for example.
+### ~~Revamp the way core settings are updated. Currently the core requires a restart in order to apply changes like rotation, phone keylayout, etc. due to the way it's implemented. Idea: On the function that gets the core options from the frontend "check_variables()", find a way of packing all of the options and sending them through the pipes with a distinct size, so that the java app can detect it and call the config update function to change most of those settings without needing to restart.~~ (DONE)
+
+### ~~Add some extra pointer visuals for games that might use it as a crosshair for example.~~ (Scrap that, not really useful)
 
 ### Find a way of allowing the core to log its output in the libretro frontend, and expose a config for it.
 
