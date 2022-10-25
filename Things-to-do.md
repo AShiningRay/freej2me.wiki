@@ -12,7 +12,7 @@
 
 ### ~~Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors~~ (DONE, not sent to the main repo yet)
 
-### Expose the audio on/off config to the frontend as well, some games currently only boot or work well with sound disabled
+### ~~Expose the audio on/off config to the frontend as well, some games currently only boot or work well with sound disabled~~ (DONE, not pushed to the main repo yet)
 
 ### ~~Revamp the way core settings are updated. Currently the core requires a restart in order to apply changes like rotation, phone keylayout, etc. due to the way it's implemented. Idea: On the function that gets the core options from the frontend "check_variables()", find a way of packing all of the options and sending them through the pipes with a distinct size, so that the java app can detect it and call the config update function to change most of those settings without needing to restart.~~ (DONE)
 
@@ -36,7 +36,11 @@ Currently, the core only builds on windows with the help of MinGW and a few othe
 
 A few games such as Medal of Honor Airborne, NitroStreet Racing 2 and Asphalt Nitro crash when sound is enabled, so improvements to the audio subsystem need to be made.
 
-### Implement players for the "audio/amr" and "audio/mpeg" types
+### Try to implement the IMA WAV ADPCM codec.
+
+By far the most common media codec whenever audio doesn't play as expected, it's used by many Gameloft titles, and also by many other developers.
+
+### Try implementing players for the "audio/amr" and "audio/mpeg" types
 
 Lots of games use those audio types for their files. For now, they aren't even played.
 
