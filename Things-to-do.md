@@ -18,7 +18,7 @@
 
 ### ~~Add some extra pointer visuals for games that might use it as a crosshair for example.~~ (Scrap that, not really useful)
 
-### Find a way of allowing the core to log its output in the libretro frontend, and expose a config for it.
+### ~~Find a way of allowing the core to log its output in the libretro frontend, and expose a config for it.~~ (Adding log support to the libretro Java app isn't particularly useful, usually i only set up some debug code in a specific block where i want to implement something or check how to do something differently, so there's no practical use to have logging in places i have no idea what to look for)
 
 
 # ~~Implement screen rotation in FreeJ2ME's awt (maybe also sdl) frontend.~~ (DONE)
