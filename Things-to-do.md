@@ -4,15 +4,15 @@
 
 ### ~~Expose the input data to the core, allowing remaps and giving the user more info on what each key does~~ (DONE)
 
-### ~~Update the config and save paths to allow both the libretro and the other frontends to save correctly~~ (DONE, not merged in the main repo yet)
+### ~~Update the config and save paths to allow both the libretro and the other frontends to save correctly~~ (DONE)
 
-### ~~Expose the core configs to the frontend, allowing screen res, rotation, FPS, etc. to be changed.~~ (DONE, Rewritten and works, but won't be pushed as a PR to the main repo yet).
+### ~~Expose the core configs to the frontend, allowing screen res, rotation, FPS, etc. to be changed.~~ (DONE).
 
-### ~~Improve the frontend's emulated pointer's speed, analog mapping and animations~~ (DONE, not sent to the main repo yet)
+### ~~Improve the frontend's emulated pointer's speed, analog mapping and animations~~ (DONEt)
 
-### ~~Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors~~ (DONE, not sent to the main repo yet)
+### ~~Expose the analog-controlled pointer speed to the frontend, as well as add the possibility of changing the pointer's colors~~ (DONE)
 
-### ~~Expose the audio on/off config to the frontend as well, some games currently only boot or work well with sound disabled~~ (DONE, not pushed to the main repo yet)
+### ~~Expose the audio on/off config to the frontend as well, some games currently only boot or work well with sound disabled~~ (DONE)
 
 ### ~~Revamp the way core settings are updated. Currently the core requires a restart in order to apply changes like rotation, phone keylayout, etc. due to the way it's implemented. Idea: On the function that gets the core options from the frontend "check_variables()", find a way of packing all of the options and sending them through the pipes with a distinct size, so that the java app can detect it and call the config update function to change most of those settings without needing to restart.~~ (DONE)
 
@@ -38,11 +38,15 @@ A few games such as Medal of Honor Airborne, NitroStreet Racing 2 and Asphalt Ni
 
 ### ~~Try to implement the IMA WAV ADPCM codec.~~ (DONE)
 
-By far the most common media codec whenever audio doesn't play as expected, it's used by many Gameloft titles, and also by many other developers.
+By far the most common media codec whenever a WAV audio file doesn't play as expected, it's used by many Gameloft titles, and also by many other developers.
 
-### Try implementing players for the "audio/amr" and "audio/mpeg" types
+### Try implementing a player and codec for the "audio/amr" format
 
-Lots of games use those audio types for their files. For now, they aren't even played.
+Lots of games use this audio format for their files. For now, they aren't even played, according to [Nokia's documentation on AMR](https://web.archive.org/web/20110625112053/http://www.developer.nokia.com/Community/Wiki/AMR_format), files using the "audio/amr" mime type are usually encoded as AMR-NB (NarrowBand, and it makes sense on J2ME devices where processing power is limited, and so is storage and RAM for applications), which means that decoding AMR-NB might be a good starting point given it's likely to be the most popular.
+
+### Try to implement a player and codec for "audio/mpeg"
+
+Same issue as above, although "audio/mpeg" is nowhere near as common as "audio/amr" or IMA ADPCM "audio/wav" files.
 
 
 # Add missing functions needed by some games.
@@ -77,7 +81,7 @@ Although i also didn't find a game that explicitly needs this, having a more com
 
 # Improve the emulator's 3D Rendering
 
-### Implement the JSR184 (M3G 1.1) libraries for 3D rendering
+### Implement the JSR184 (M3G 1.1) libraries for 3D rendering, VERY complicated and time-consuming to do.
 
 Most 3D games use this library to render 3D graphics, so a working implementation of it would boost the emulator's compatibility immensely on 3D games.
 
