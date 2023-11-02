@@ -29,6 +29,14 @@ While the retroarch core can rotate its screen to be able play some touch-based 
 
 Currently, the core only builds on windows with the help of MinGW and a few other unix/GNU tools such as cygwin. But this is far from ideal and is prone to cause problems in Retroarch, that fails to load the windows core due to the heavy reliance on unix calls such as fork() and pipe().
 
+# ~~Rework FreeJ2ME's AWT frontend~~ (DONE)
+
+FreeJ2ME's current AWT frontend is nothing more than a simple window with no options within, making the "ESC" menu the only way to change settings around. It's possible to use Java's AWT objects to build a mouse-friendly UI that's also more robust and easier to use than what is currently used.
+
+# Introduce input remapping support to FreeJ2ME's AWT frontend
+
+Currently, there's no way of doing that and keys are hardcoded into FreeJ2ME.
+
 
 # Audio subsystem patches
 
@@ -48,6 +56,7 @@ Lots of games use this audio format for their files. For now, they aren't even p
 
 Same issue as above, although "audio/mpeg" is nowhere near as common as "audio/amr" or IMA ADPCM "audio/wav" files.
 
+### ~~Fix duplicated playback of wav and midi streams~~ (DONE)
 
 # Add missing functions needed by some games.
 
